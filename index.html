@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signal Atlas · Machine learning research map</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><div class="row wrap"><a class="brand" href="./"><img src="mark.svg" alt="">Signal Atlas</a>
+<nav class="flex"><button id="bench">Benchmark</button><a href="https://github.com/Hellfire3675/signal-atlas">GitHub ↗</a></nav></div></header>
+<main class="wrap">
+<div class="row intro"><div><h1>Map the literature.</h1><p>Find machine learning papers by topic, keyword or meaning.</p></div><span class="meta">36 papers &nbsp; / &nbsp; 6 topics</span></div>
+<form id="search" class="flex">
+<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input id="query" type="search" aria-label="Search papers" placeholder="Ask a question or search for a paper…" maxlength="500">
+<select id="mode" aria-label="Search method"><option value="hybrid">Hybrid</option><option value="vector">Vector</option><option value="keyword">Keyword</option></select>
+<button class="primary">Search</button>
+</form>
+<div class="flex examples" id="examples"><span>Try</span></div>
+<div id="status" role="status"></div>
+<div class="workspace">
+<section class="map">
+<div class="row"><h2>Research map</h2><button id="home">Reset view ↺</button></div>
+<div id="plot" aria-label="Interactive paper map"><svg viewBox="0 0 700 430" id="graph" role="group" aria-label="Paper relationships"></svg></div>
+<div id="legend" class="flex"></div>
+</section>
+<aside><div id="detail"></div><div id="list"></div></aside>
+</div>
+<footer class="row"><span>Links connect each paper to its three nearest neighbors in 384 dimensions.</span><button id="about">How search works ↗</button></footer>
+</main>
+<dialog id="modal"><form method="dialog"><button aria-label="Close">×</button></form><div id="body"></div></dialog>
+</body></html>
