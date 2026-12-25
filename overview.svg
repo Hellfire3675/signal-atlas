@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230">
+<rect width="1000" height="230" rx="19" fill="#f2f6ef"/>
+<text x="48" y="110" font-family="Georgia,serif" font-size="63" letter-spacing="-2" fill="#142b32">Signal Atlas</text>
+<text x="50" y="154" font-family="Segoe UI,Arial,sans-serif" fill="#38625e" font-size="19">36 papers · 75 links · 384 dimensions</text>
+<g stroke="#b8c9ca" stroke-width="1.4">
+<path d="M679 66L768 92"/>
+<path d="M679 66L588 47"/>
+<path d="M679 66L735 71"/>
+<path d="M679 66L527 59"/>
+<path d="M768 92L735 71"/>
+<path d="M768 92L860 73"/>
+<path d="M768 92L708 120"/>
+<path d="M768 92L830 106"/>
+<path d="M768 92L772 75"/>
+<path d="M768 92L757 108"/>
+<path d="M768 92L776 138"/>
+<path d="M588 47L577 27"/>
+<path d="M588 47L559 27"/>
+<path d="M588 47L572 37"/>
+<path d="M588 47L538 43"/>
+<path d="M588 47L694 42"/>
+<path d="M588 47L554 84"/>
+<path d="M588 47L565 75"/>
+<path d="M735 71L772 75"/>
+<path d="M577 27L559 27"/>
+<path d="M577 27L572 37"/>
+<path d="M577 27L542 72"/>
+<path d="M559 27L572 37"/>
+<path d="M559 27L538 43"/>
+<path d="M919 38L860 73"/>
+<path d="M919 38L926 47"/>
+<path d="M919 38L906 50"/>
+<path d="M919 38L952 38"/>
+<path d="M860 73L906 50"/>
+<path d="M860 73L830 106"/>
+<path d="M926 47L906 50"/>
+<path d="M926 47L952 38"/>
+<path d="M926 47L872 49"/>
+<path d="M906 50L952 38"/>
+<path d="M906 50L872 49"/>
+<path d="M872 49L772 75"/>
+<path d="M572 37L565 75"/>
+<path d="M614 87L527 59"/>
+<path d="M614 87L538 43"/>
+<path d="M614 87L708 120"/>
+<path d="M527 59L538 43"/>
+<path d="M708 120L757 108"/>
+<path d="M708 120L748 159"/>
+<path d="M830 106L776 138"/>
+<path d="M799 71L772 75"/>
+<path d="M799 71L757 108"/>
+<path d="M799 71L797 89"/>
+<path d="M789 176L757 108"/>
+<path d="M789 176L818 205"/>
+<path d="M789 176L803 201"/>
+<path d="M772 75L694 42"/>
+<path d="M772 75L757 108"/>
+<path d="M772 75L797 89"/>
+<path d="M772 75L595 103"/>
+<path d="M694 42L757 108"/>
+<path d="M797 89L776 138"/>
+<path d="M813 189L818 205"/>
+<path d="M813 189L748 159"/>
+<path d="M813 189L776 138"/>
+<path d="M813 189L832 201"/>
+<path d="M813 189L803 201"/>
+<path d="M818 205L832 201"/>
+<path d="M818 205L803 201"/>
+<path d="M748 159L776 138"/>
+<path d="M776 138L582 137"/>
+<path d="M832 201L803 201"/>
+<path d="M554 84L565 75"/>
+<path d="M554 84L595 103"/>
+<path d="M554 84L544 117"/>
+<path d="M554 84L542 72"/>
+<path d="M565 75L544 117"/>
+<path d="M565 75L582 137"/>
+<path d="M565 75L542 72"/>
+<path d="M595 103L542 72"/>
+<path d="M544 117L582 137"/></g>
+<circle cx="679" cy="66" r="5.6" fill="#3f68dd" stroke="white" stroke-width="1.5"/>
+<circle cx="768" cy="92" r="5.6" fill="#3f68dd" stroke="white" stroke-width="1.5"/>
+<circle cx="588" cy="47" r="5.6" fill="#3f68dd" stroke="white" stroke-width="1.5"/>
+<circle cx="735" cy="71" r="5.6" fill="#3f68dd" stroke="white" stroke-width="1.5"/>
+<circle cx="577" cy="27" r="5.6" fill="#3f68dd" stroke="white" stroke-width="1.5"/>
+<circle cx="559" cy="27" r="5.6" fill="#3f68dd" stroke="white" stroke-width="1.5"/>
+<circle cx="919" cy="38" r="5.6" fill="#079680" stroke="white" stroke-width="1.5"/>
+<circle cx="860" cy="73" r="5.6" fill="#079680" stroke="white" stroke-width="1.5"/>
+<circle cx="926" cy="47" r="5.6" fill="#079680" stroke="white" stroke-width="1.5"/>
+<circle cx="906" cy="50" r="5.6" fill="#079680" stroke="white" stroke-width="1.5"/>
+<circle cx="952" cy="38" r="5.6" fill="#079680" stroke="white" stroke-width="1.5"/>
+<circle cx="872" cy="49" r="5.6" fill="#079680" stroke="white" stroke-width="1.5"/>
+<circle cx="572" cy="37" r="5.6" fill="#dd7433" stroke="white" stroke-width="1.5"/>
+<circle cx="614" cy="87" r="5.6" fill="#dd7433" stroke="white" stroke-width="1.5"/>
+<circle cx="527" cy="59" r="5.6" fill="#dd7433" stroke="white" stroke-width="1.5"/>
+<circle cx="538" cy="43" r="5.6" fill="#dd7433" stroke="white" stroke-width="1.5"/>
+<circle cx="708" cy="120" r="5.6" fill="#dd7433" stroke="white" stroke-width="1.5"/>
+<circle cx="830" cy="106" r="5.6" fill="#dd7433" stroke="white" stroke-width="1.5"/>
+<circle cx="799" cy="71" r="5.6" fill="#9a57cd" stroke="white" stroke-width="1.5"/>
+<circle cx="789" cy="176" r="5.6" fill="#9a57cd" stroke="white" stroke-width="1.5"/>
+<circle cx="772" cy="75" r="5.6" fill="#9a57cd" stroke="white" stroke-width="1.5"/>
+<circle cx="694" cy="42" r="5.6" fill="#9a57cd" stroke="white" stroke-width="1.5"/>
+<circle cx="757" cy="108" r="5.6" fill="#9a57cd" stroke="white" stroke-width="1.5"/>
+<circle cx="797" cy="89" r="5.6" fill="#9a57cd" stroke="white" stroke-width="1.5"/>
+<circle cx="813" cy="189" r="5.6" fill="#da516b" stroke="white" stroke-width="1.5"/>
+<circle cx="818" cy="205" r="5.6" fill="#da516b" stroke="white" stroke-width="1.5"/>
+<circle cx="748" cy="159" r="5.6" fill="#da516b" stroke="white" stroke-width="1.5"/>
+<circle cx="776" cy="138" r="5.6" fill="#da516b" stroke="white" stroke-width="1.5"/>
+<circle cx="832" cy="201" r="5.6" fill="#da516b" stroke="white" stroke-width="1.5"/>
+<circle cx="803" cy="201" r="5.6" fill="#da516b" stroke="white" stroke-width="1.5"/>
+<circle cx="554" cy="84" r="5.6" fill="#bd9421" stroke="white" stroke-width="1.5"/>
+<circle cx="565" cy="75" r="5.6" fill="#bd9421" stroke="white" stroke-width="1.5"/>
+<circle cx="595" cy="103" r="5.6" fill="#bd9421" stroke="white" stroke-width="1.5"/>
+<circle cx="544" cy="117" r="5.6" fill="#bd9421" stroke="white" stroke-width="1.5"/>
+<circle cx="582" cy="137" r="5.6" fill="#bd9421" stroke="white" stroke-width="1.5"/>
+<circle cx="542" cy="72" r="5.6" fill="#bd9421" stroke="white" stroke-width="1.5"/>
+</svg>
