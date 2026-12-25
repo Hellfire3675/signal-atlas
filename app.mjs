@@ -47,8 +47,7 @@ function graph() {
     neighbors.has(b) - neighbors.has(a));
   for (const i of order) {
     const p = papers[i], [x, y] = coords[i];
-    const group = svg('g', { tabindex: 0, role: 'button', 'aria-label': 'Open ' + p.label,
-      'aria-pressed': i === focus });
+    const group = svg('g', {});
     tone(group, p.topic);
     const title = svg('title', {});
     title.textContent = p.title;
@@ -56,8 +55,9 @@ function graph() {
     if (active) group.classList.add('selected');
     if (topic && p.topic !== topic) group.classList.add('dim');
     const radius = active ? 12 : neighbors.has(i) ? 8 : 6;
-    group.append(title, svg('circle', { cx:x, cy:y, r:radius + 6, class:'halo' }),
-      svg('circle', { cx:x, cy:y, r:radius }));
+    const target = svg('circle', { cx:x, cy:y, r:radius, tabindex: 0, role: 'button',
+      'aria-label': 'Open ' + p.label, 'aria-pressed': active });
+    group.append(title, svg('circle', { cx:x, cy:y, r:radius + 6, class:'halo' }), target);
     const w = p.label.length * (active ? 8.5 : 7) + 6;
     for (const [dx, dy] of [[0, -radius-11], [0, radius+11], [w/2+12, 0], [-w/2-12, 0]]) {
       const cx = Math.min(696-w/2, Math.max(w/2+4, x + dx)), cy = y + dy;
@@ -66,13 +66,20 @@ function graph() {
         box[2] > l && box[0] < r && box[3] > t && box[1] < b)) continue;
       const label = svg('text', { x:cx, y:cy+4, 'text-anchor':'middle' });
       label.textContent = p.label;
-      group.append(label);
+      // Bridge the whitespace between the caption and the circular hit area.
+      const bridge = svg('line', { x1:x, y1:y, x2:cx, y2:cy });
+      bridge.style.cssText = 'stroke:transparent;stroke-width:14px';
+      group.append(bridge, label);
       boxes.push(box);
       break;
     }
     group.onclick = () => { browse(p); reveal(); };
     group.onkeydown = e => {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); group.onclick(); }
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        group.onclick();
+        root.querySelector('[aria-pressed=true]').focus({ preventScroll:true });
+      }
     };
     groups.push(group);
   }

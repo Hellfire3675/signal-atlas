@@ -45,7 +45,9 @@ g .halo{fill:var(--tone);opacity:.14;stroke:none}
 g:hover .halo,g:focus .halo,g.selected .halo{opacity:.28}
 g.selected text{font-weight:750;font-size:14px}
 g.dim{opacity:.35}
-g.dim:hover,g.dim:focus{opacity:1}
+g.dim:hover,g.dim:focus-within{opacity:1}
+g circle:focus-visible{outline:2px solid var(--tone);outline-offset:4px}
+g text{pointer-events:bounding-box}
 #legend{flex-wrap:wrap;justify-content:center;gap:2px;border-top:1px solid var(--line);padding-top:12px}
 #legend button{font-size:12px;padding:6px 9px;display:flex;align-items:center;gap:6px;border-radius:10px}
 i{display:inline-block;width:9px;height:9px;background:var(--tone);border-radius:50%;flex-shrink:0}
