@@ -1,0 +1,37 @@
+id	topic	label	title	note
+1706.03762	Language	Transformer	Attention Is All You Need	Self-attention replaces recurrent layers in an encoder and decoder for machine translation.
+1810.04805	Language	BERT	BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding	A masked token objective teaches a bidirectional encoder to use context on both sides of a word.
+2005.14165	Language	GPT-3	Language Models are Few-Shot Learners	Examples in a prompt can steer a large autoregressive language model without updating its weights.
+1910.10683	Language	T5	Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer	A text-to-text format lets the same encoder and decoder handle translation, classification and summarization.
+2302.13971	Language	LLaMA	LLaMA: Open and Efficient Foundation Language Models	A family of decoder language models trained on public data explores how much capability fits in smaller sizes.
+2203.15556	Language	Chinchilla	Training Compute-Optimal Large Language Models	Studies how to divide a fixed compute budget between model parameters and training tokens.
+2005.11401	Retrieval	RAG	Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks	A question answering system looks up passages in an external index to ground generated answers in documents.
+1908.10084	Retrieval	Sentence-BERT	Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks	Siamese encoders map sentences to vectors for efficient semantic similarity comparisons and clustering.
+2004.04906	Retrieval	DPR	Dense Passage Retrieval for Open-Domain Question Answering	Separate question and passage encoders learn to retrieve evidence for open-domain questions using dot products.
+2004.12832	Retrieval	ColBERT	ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT	Matches individual query token vectors against indexed document tokens with a late interaction scoring function.
+2104.08663	Retrieval	BEIR	BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models	Tests whether search systems transfer to unfamiliar domains across a collection of retrieval datasets.
+2212.03533	Retrieval	E5	Text Embeddings by Weakly-Supervised Contrastive Pre-training	Learns general purpose passage and query embeddings from text pairs with a contrastive objective.
+2106.09685	Efficiency	LoRA	LoRA: Low-Rank Adaptation of Large Language Models	Freezes pretrained weights and learns small low-rank updates to reduce the cost of fine-tuning.
+2305.14314	Efficiency	QLoRA	QLoRA: Efficient Finetuning of Quantized LLMs	Trains adapters through a frozen four-bit language model to save GPU memory during fine-tuning.
+2205.14135	Efficiency	FlashAttention	FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness	Tiles attention computation to reduce traffic between GPU memory and on-chip storage without approximating attention.
+2309.06180	Efficiency	PagedAttention	Efficient Memory Management for Large Language Model Serving with PagedAttention	Organizes cached attention keys and values into blocks to reduce wasted memory when serving many requests.
+2210.17323	Efficiency	GPTQ	GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers	Compresses pretrained transformer weights to a few bits using an approximate second-order method.
+1910.01108	Efficiency	DistilBERT	DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter	A compact student encoder learns from a larger teacher via knowledge distillation.
+1512.03385	Vision	ResNet	Deep Residual Learning for Image Recognition	Skip connections make it easier to train very deep convolutional networks for image classification.
+2010.11929	Vision	ViT	An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale	Splits images into patches and treats each patch as an input token for a visual transformer.
+2103.00020	Vision	CLIP	Learning Transferable Visual Models From Natural Language Supervision	Contrastive training aligns pictures with captions so text prompts can define new visual classes.
+2304.02643	Vision	SAM	Segment Anything	A promptable segmentation model produces object masks from clicks, boxes or other input prompts.
+2005.12872	Vision	DETR	End-to-End Object Detection with Transformers	Treats object detection as set prediction with learned queries and bipartite matching.
+2002.05709	Vision	SimCLR	A Simple Framework for Contrastive Learning of Visual Representations	Learns image features without labels by bringing augmented views of the same photograph closer together.
+2006.11239	Generation	DDPM	Denoising Diffusion Probabilistic Models	Learns to reverse a sequence of noise additions to generate images from random noise.
+2112.10752	Generation	Latent diffusion	High-Resolution Image Synthesis with Latent Diffusion Models	Runs a denoising process in a compressed latent space to synthesize high resolution images from text.
+1406.2661	Generation	GAN	Generative Adversarial Networks	A generator competes with a discriminator that tries to distinguish generated samples from real data.
+1312.6114	Generation	VAE	Auto-Encoding Variational Bayes	Uses a reparameterized latent variable to train a probabilistic encoder and decoder with gradients.
+2010.02502	Generation	DDIM	Denoising Diffusion Implicit Models	A non-Markovian sampling process reduces the number of steps needed for diffusion image generation.
+2212.09748	Generation	DiT	Scalable Diffusion Models with Transformers	Replaces a diffusion model's convolutional backbone with a transformer over latent image patches.
+2203.02155	Alignment	InstructGPT	Training language models to follow instructions with human feedback	Human rankings train a reward model that guides a language model toward responses people prefer.
+2305.18290	Alignment	DPO	Direct Preference Optimization: Your Language Model is Secretly a Reward Model	Learns from pairs of preferred and rejected answers without fitting a separate reward network.
+2212.08073	Alignment	Constitutional AI	Constitutional AI: Harmlessness from AI Feedback	Written principles guide model critiques and revisions before training with AI-generated feedback.
+1706.03741	Alignment	Human preferences	Deep reinforcement learning from human preferences	People compare short behavior clips to teach a reward function for reinforcement learning agents.
+1707.06347	Alignment	PPO	Proximal Policy Optimization Algorithms	Constrains policy updates with a surrogate objective for reinforcement learning.
+2306.05685	Alignment	LLM judge	Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena	Studies how well automatic language model judges agree with human comparisons of chatbot answers.
